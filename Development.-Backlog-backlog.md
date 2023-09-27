@@ -1,1 +1,2 @@
 - add missing flake8 plugins
+- update fastapi and pydantic to the latest versions
