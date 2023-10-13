@@ -1,4 +1,4 @@
-- add `needs` to third job of `cleanup.yml`
+- remove `src = ...` option from `.ruff.toml` because we want our import to explicitly contain full path to the imported package
 
 ------------------------------------
 
