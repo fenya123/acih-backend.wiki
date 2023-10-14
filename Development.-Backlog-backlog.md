@@ -1,4 +1,4 @@
-- remove `src = ...` option from `.ruff.toml` because we want our imports to explicitly contain full path to the imported package
+- remove `src = ...` option from `.ruff.toml` because we want our imports to explicitly contain full path to the imported module
 
 ------------------------------------
 
