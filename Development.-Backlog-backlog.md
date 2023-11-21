@@ -1,4 +1,5 @@
 - remove `src = ...` option from `.ruff.toml` because we want our imports to explicitly contain full path to the imported module
+- fix path to `example.env` file in "Run tests" section in `README.md`
 
 ------------------------------------
 
