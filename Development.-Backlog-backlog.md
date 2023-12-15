@@ -1,3 +1,5 @@
+- add missing pagination to endpoints where it's needed
+
 (may be deffered for some time)
 
 - add missing flake8 plugins
