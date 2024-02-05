@@ -1,3 +1,8 @@
+(important but may be deffered)
+
+- encapsulate domain constraints into custom types
+
+
 (may be deffered for some time)
 
 - add missing flake8 plugins
