@@ -1,3 +1,5 @@
+- create enum for BUCKETS const
+
 (important but may be deffered)
 
 - encapsulate domain constraints into custom types
