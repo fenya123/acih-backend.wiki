@@ -1,3 +1,4 @@
+- add match login/username endpoint
 - create enum for BUCKETS const
 
 (important but may be deffered)
