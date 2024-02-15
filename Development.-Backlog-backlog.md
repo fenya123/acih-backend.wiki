@@ -1,5 +1,6 @@
 - add match login/username endpoint
 - create enum for BUCKETS const
+- change type of a salt column in PasswordHash table from str to UUID
 
 (important but may be deffered)
 
